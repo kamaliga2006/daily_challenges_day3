@@ -1,0 +1,99 @@
+Write a c program
+ to addition, subtraction, multiplication, division, modulo division of two
+ numbers.
+
+ 
+ 
+ 
+
+ 
+ 
+#include<stdio.h>
+
+ 
+ 
+int main(){
+
+ 
+ 
+    int a,b;
+
+ 
+ 
+    scanf("%d%d",&a,&b);
+
+ 
+ 
+    printf("%d\n",a+b);
+
+ 
+ 
+    printf("%d\n",a-b);
+
+ 
+ 
+    printf("%d\n",a*b);
+
+ 
+ 
+    printf("%d\n",a/b); 
+
+ 
+ 
+    printf("%d\n",a%b);
+
+ 
+ 
+    return 0;
+
+ 
+ 
+}
+2.Write a C Program to Swap two numbers using third variable.
+#include<stdio.h>
+Int main() {
+    Int a, b, temp;
+    Scanf(“%d%d”, &a, &b);
+    Temp = a;
+    A = b;
+    B = temp;
+    Printf(“After swapping: a = %d, b = %d”, a, b);
+    Return 0;
+}
+3.Write a CProgram to Swap of two numbers without using third variable.
+#include<stdio.h>
+Int main() {
+    Int a, b;
+    Scanf(“%d%d”, &a, &b);
+    A = a + b;
+    B = a – b;
+    A = a – b;
+    Printf(“After swapping: a = %d, b = %d”, a, b);
+    Return 0;
+}
+4Write CProgram to print the last digit and all digits Except last digit of givenNumber N.
+#include<stdio.h>
+Int main() {
+    Int n, lastDigit, exceptLast;
+    Scanf(“%d”, &n);
+    lastDigit = n % 10;
+    exceptLast = n / 10;
+    printf(“Last digit: %d\n”, lastDigit);
+    printf(“Except last digit: %d”, exceptLast);
+    return 0;
+}
+5..Write a CProgram to print the square and cube of a given number.
+#include<stdio.h>
+Int main() {
+    Int n;
+    Scanf(“%d”, &n);
+    Printf(“Square: %d\n”, n * n);
+    Printf(“Cube: %d”, n * n * n);
+    Return 0;
+}
+
+ 
+ 
+
+
+
